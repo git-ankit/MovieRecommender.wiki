@@ -1,10 +1,16 @@
 Recommend a user with a set of movies that they might like by considering the movies they have liked in the past and also considering the movies liked by other users that have a similar taste like them.</br>
 </br>
+
 Approaches:</br>
+
 Content-Based</br>
+
 Collaborative Filtering</br>
+
 Item - Item Collaborative Filtering</br>
+
 User - user Collaborative Filtering</br>
+
 
 Our Approach</br>
 There are two major approaches to implement recommendation systems: Content-Based and Collaborative Filtering.</br>
