@@ -40,4 +40,3 @@ Let’s consider Romeo has watched Avenger’s Infinity War and has given a rati
 Now, let’s consider Juliet has watched movies Avenger’s Infinity War and Avenger’s Endgame and has rated both the movies very well (5/5).</br>
 Now, according to the movie recommendation system, it uses Collaborative Filtering to get the movies from the other movies from different user’s with the highest correlation and good rating and gives the suggestion to Romeo to watch Avenger’s Endgame.</br>
 </br>
-Join Us In Phase -2 to build Moviebuddy that would in-turn help us during this Pandemic. Cheers!</br>
