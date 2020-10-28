@@ -6,4 +6,6 @@
 4. Also ask the user how satisfied is he/she with the recommended movies.
 4. Collect your results and quantify them.
 
-Make sure you taste your own medicine first and take into account other peoples familiarity with the system before you design your tests.
+Note: Our system can be virtually uploaded to sites like [Code SandBox](https://codesandbox.io/), for easier testing.
+
+Make sure you taste your own medicine first and take into account other people's familiarity with the system before you design your tests.
